@@ -6,8 +6,8 @@
   },
   "unesco": {
     "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=id_no,name_en,iso_codes,category,coordinates",
-    "sha256": "88ef4a517cf34b3ba90875fe56eefbdb26cf28313a4797b592dee3f14d34e0c3",
-    "modified": "2026-11-08T03:07:39+00:00"
+    "sha256": "b9332e6fd09c595164d21aa208459ad8bf1669feb5e984ae4eeb472c561c2d67",
+    "modified": "2026-11-15T03:07:50+00:00"
   },
   "geonames-cities": {
     "url": "https://download.geonames.org/export/dump/cities1000.zip",
