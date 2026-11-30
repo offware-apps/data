@@ -100,4 +100,4 @@ npm run refresh                             # look for newer saved sources (add 
 npm run build
 ```
 
-Code: AGPL-3.0. Data: each dataset under its source's licence, as above.
+Code: MIT. Data: each dataset under its source's licence, as above.
