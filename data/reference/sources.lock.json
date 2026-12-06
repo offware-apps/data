@@ -6,19 +6,19 @@
   },
   "unesco": {
     "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=id_no,name_en,iso_codes,category,coordinates",
-    "sha256": "b772111f80e25ef3e73cc33e5dcd4732d85dfbee423971d1857bac1b91e7ddb3",
-    "modified": "2026-11-29T03:08:21+00:00"
+    "sha256": "89c6689f5ee26d2d642d27d3993e9f294d7674603f190fc5a97417aac5a47c89",
+    "modified": "2026-12-06T03:08:02+00:00"
   },
   "geonames-cities": {
     "url": "https://download.geonames.org/export/dump/cities1000.zip",
-    "sha256": "b147460ad1e6d31e2f887fa4472fce5c9fc933c22319b9627b2d7834a0b1ebfc",
-    "etag": "\"a92e0f-65f2ec8d6d0c1\"",
-    "lastModified": "Sun, 01 Nov 2026 03:40:02 GMT"
+    "sha256": "4d04687697f72e802578b347d411ca6a2a91cb369841946a321f413fee0f2295",
+    "etag": "\"a99315-661ef00991b0f\"",
+    "lastModified": "Sun, 06 Dec 2026 03:49:55 GMT"
   },
   "geonames-admin1": {
     "url": "https://download.geonames.org/export/dump/admin1CodesASCII.txt",
-    "sha256": "42458864faa9887933d75c33408d4a808b765edbcd62a1328fa9e8cfcdfc718e",
-    "etag": "\"24fd6-65f2ec8d6d4a9\"",
-    "lastModified": "Sun, 01 Nov 2026 03:40:02 GMT"
+    "sha256": "2e4867f5397acb056ea26377601b57af37cb4c81399770225018e9e439e91ad3",
+    "etag": "\"25013-661ef009922df\"",
+    "lastModified": "Sun, 06 Dec 2026 03:49:55 GMT"
   }
 }
