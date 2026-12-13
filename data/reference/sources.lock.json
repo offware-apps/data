@@ -1,13 +1,13 @@
 {
   "countries": {
     "url": "https://raw.githubusercontent.com/mledoze/countries/master/countries.json",
-    "sha256": "c48c0d479fc71799c8f5b1b1a6eee4a4a6a86f626c29b9db62b542bf1b8d8741",
-    "etag": "W/\"25af523399936fcdb8a4e52010519dc842ed77b21a830a24eb6478daa10d0830\""
+    "sha256": "b123c13c4b87255c8060d4016540ab1a7b7c896f8ba2ec48a0f4e76e8f054152",
+    "etag": "W/\"04898d47f2fc5cd1bccd6d238d2eb50511ab507d5f0fca361ba74ac16c4b8a9c\""
   },
   "unesco": {
     "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=id_no,name_en,iso_codes,category,coordinates",
-    "sha256": "89c6689f5ee26d2d642d27d3993e9f294d7674603f190fc5a97417aac5a47c89",
-    "modified": "2026-12-06T03:08:02+00:00"
+    "sha256": "2b3224a6b0f6cef5adb8d408708b729c8d1683b143ad1087ebc736d1fe6d4095",
+    "modified": "2026-12-13T03:07:39+00:00"
   },
   "geonames-cities": {
     "url": "https://download.geonames.org/export/dump/cities1000.zip",
